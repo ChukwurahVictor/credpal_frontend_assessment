@@ -1,0 +1,56 @@
+/* Axiforma font from local files */
+@font-face {
+  font-family: 'Axiforma';
+  src: url('/Axiforma-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Axiforma';
+  src: url('/Axiforma-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Axiforma';
+  src: url('/Axiforma-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Axiforma', system-ui, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#04FFFF] text-gray-900 px-6 py-3 rounded-full font-semibold transition-all duration-200 hover:opacity-90;
+  }
+
+  .btn-outline {
+    @apply border border-white text-white px-6 py-2 rounded-full font-medium transition-all duration-200 hover:bg-white/10;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-black focus:border-transparent transition-all duration-200;
+  }
+
+  .input-field::placeholder {
+    @apply text-gray-400;
+  }
+}
